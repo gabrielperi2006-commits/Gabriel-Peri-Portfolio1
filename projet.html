@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- Security / Best practices -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; img-src 'self' data: https:; media-src 'self'; style-src 'self'; script-src 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
+<meta name="description" content="Découvrez les projets de Gabriel Peri - Portfolio de projets automobiles, shootings créatifs et productions vidéo réalisées pour des marques et particuliers.">
+    <meta name="theme-color" content="#1E7BFF">
+    <meta name="keywords" content="Projets, Automobile, Vidéo, Photographie, Portfolio, Production">
+    <meta name="author" content="Gabriel Peri">
+    <meta property="og:title" content="Mes Projets - Gabriel Peri">
+    <meta property="og:description" content="Découvrez les projets de Gabriel Peri - Portfolio de projets automobiles, shootings créatifs et productions vidéo.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gabrielperi.com/projet.html">
+        <link rel="canonical" href="https://gabrielperi.com/projet.html">
+<meta property="og:image" content="https://gabrielperi.com/logo-gpp.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect fill='%231E7BFF' width='32' height='32'/><text x='16' y='24' font-size='24' font-weight='bold' fill='white' text-anchor='middle'>GP</text></svg>">
+    <!-- Performance -->
+    <link rel="preload" href="styles.css" as="style">
+    <link rel="preload" href="projet.css" as="style">
+    <link rel="preload" as="image" href="porsche_rear.webp" fetchpriority="high">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="projet.css">
+
+<title>Mes Projets - Gabriel Peri</title>
+</head>
+<body>
+    <nav class="site-nav">
+        <!-- Si ton index s'appelle autrement, adapte le lien -->
+        <a href="index.html#accueil" class="logo site-nav__logo">
+            <img src="logo-gpp.webp" alt="Logo GPP - Gabriel Peri" class="site-nav__logo-img" decoding="async" fetchpriority="high" width="60" height="60">
+        </a>
+
+        <!-- Burger CSS -->
+        <input type="checkbox" id="menu-toggle" class="site-nav__checkbox">
+        <label class="menu-toggle site-nav__toggle" for="menu-toggle" aria-label="Ouvrir ou fermer le menu" aria-controls="site-menu">
+            <span class="site-nav__bar"></span>
+            <span class="site-nav__bar"></span>
+            <span class="site-nav__bar"></span>
+        </label>
+
+        <ul class="site-nav__list" id="site-menu" aria-label="Menu principal">
+            <li class="site-nav__item"><a href="index.html#accueil" class="site-nav__link">Accueil</a></li>
+            <li class="site-nav__item"><a href="index.html#realisations" class="site-nav__link">Réalisations</a></li>
+            <li class="site-nav__item"><a href="projet.html" class="active site-nav__link site-nav__link--active">Projets</a></li>
+            <li class="site-nav__item"><a href="index.html#competences" class="site-nav__link">Compétences</a></li>
+            <li class="site-nav__item"><a href="index.html#apropos" class="site-nav__link">À Propos</a></li>
+            <li class="site-nav__item"><a href="index.html#contact" class="site-nav__link">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Mes Projets -->
+    <section id="accueil" class="hero hero--projects">
+        <div class="hero__content">
+            <div class="hero__text">
+                <img class="hero__title-car hero__title-car--rear" src="porsche_rear.webp" alt="" aria-hidden="true" loading="eager" decoding="async" fetchpriority="high" width="1200" height="1000">
+                <h1 class="hero__title">Mes Projets</h1>
+                <p class="subtitle hero__subtitle">Automobile • Vidéo • Photographie</p>
+                <p class="hero__description">Découvrez une sélection de projets automobiles, shootings créatifs et productions vidéo réalisées pour des particuliers, marques et événements en Corse et ailleurs.</p>
+                <a href="#tous-projets" class="cta-button btn btn--primary hero__cta">Voir tous les projets</a>
+            </div>
+        </div>
+    </section>
+
+    <main class="projects-page">
+            <section id="tous-projets" class="projects-section">
+<h2 class="section__title section__title--pill"><span class="status-pill status-pill--heading">COMPLÉTÉ</span></h2>
+<div class="projects-container projects__grid">
+<div class="project-card projects__card">
+<div class="project-image projects__image"><img alt="BMW M4 Competition" decoding="async" height="900" loading="lazy" src="BMW.webp" width="1200"/ fetchpriority="low"></div>
+<h3>Spot vidéo – BMW M4 Competition</h3>
+<p class="project-status projects__status status-pill status-completed">COMPLÉTÉ</p>
+<p>Réalisation d’un spot dynamique axé sur les lignes et la puissance de la BMW M4. Tournage en golden hour, plans stabilisés et séquences embarquées.</p>
+</div>
+<div class="project-card projects__card">
+<div class="project-image projects__image"><img alt="Porsche 911" decoding="async" height="900" loading="lazy" src="Porsche orange.webp" width="1200"/ fetchpriority="low"></div>
+<h3>Shooting photo – Porsche 911</h3>
+<p class="project-status projects__status status-pill status-completed">COMPLÉTÉ</p>
+<p>Série photo réalisée en bord de mer, mélangeant ambiance lifestyle et détails techniques du véhicule pour un rendu premium.</p>
+</div>
+<div class="project-card projects__card">
+<div class="project-image projects__image"><img alt="Rassemblement auto" decoding="async" height="900" loading="lazy" src="BMW.webp" width="1200"/ fetchpriority="low"></div>
+<h3>Vidéo événement – Rassemblement auto</h3>
+<p class="project-status projects__status status-pill status-completed">COMPLÉTÉ</p>
+<p>Couverture vidéo complète d’un rassemblement automobile : captation au sol et prise de vues aériennes, montage rythmé pour réseaux sociaux.</p>
+</div>
+</div>
+</section>
+
+            <section id="projets-en-cours" class="projects-section">
+<h2 class="section__title section__title--pill"><span class="status-pill status-pill--heading">EN COURS</span></h2>
+<div class="projects-container projects__grid">
+<div class="project-card projects__card">
+<div class="project-image projects__image"><img alt="Campagne social media" decoding="async" height="900" loading="lazy" src="Porsche.webp" width="1200"/ fetchpriority="low"></div>
+<h3>Campagne social media – Marque auto</h3>
+<p class="project-status projects__status status-pill status-ongoing">EN COURS</p>
+<p>Série de vidéos courtes optimisées pour Instagram et TikTok mettant en avant un nouveau modèle sportif.</p>
+</div>
+<div class="project-card projects__card">
+<div class="project-image projects__image"><img alt="Short film" decoding="async" height="900" loading="lazy" src="Ford.webp" width="1200"/ fetchpriority="low"></div>
+<h3>Short film – Passion automobile</h3>
+<p class="project-status projects__status status-pill status-ongoing">EN COURS</p>
+<p>Projet personnel mêlant storytelling, cinématique automobile et paysages de Corse pour un rendu très visuel.</p>
+</div>
+<div class="project-card projects__card">
+<div class="project-image projects__image"><img alt="Portfolio clients privés" decoding="async" height="900" loading="lazy" src="Alpine.webp" width="1200"/ fetchpriority="low"></div>
+<h3>Portfolio photo clients privés</h3>
+<p class="project-status projects__status status-pill status-ongoing">EN COURS</p>
+<p>Sélection d’images haut de gamme pour des propriétaires de véhicules de prestige, à intégrer dans un portfolio dédié.</p>
+</div>
+</div>
+</section>
+
+    <div class="back-button projects__back">
+        <a class="back-link btn btn--outline projects__back-link" href="index.html#contact">Me contacter pour un projet</a>
+    </div>
+    </main>
+</body>
+</html>
